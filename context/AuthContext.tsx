@@ -21,7 +21,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    // Auto-login
     (async () => {
       const storedToken = await getToken();
       if (storedToken) setToken(storedToken);
